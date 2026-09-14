@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Loop"
+  short_description: "Resolve PR feedback and coordinate agent re-reviews"
+  default_prompt: "Use $review-loop to handle agent feedback on this PR and continue until the latest revision passes review or needs my input."

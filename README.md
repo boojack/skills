@@ -1,7 +1,6 @@
 # Skills
 
-A collection of reusable agent skills for focused workflows: prototyping UI/UX
-ideas, tightening prose, and simplifying changed code.
+A collection of reusable agent skills for focused workflows: prototyping UI/UX ideas, tightening prose, simplifying changed code, and coordinating PR review loops.
 
 ## Install
 
@@ -18,6 +17,8 @@ npx skills update boojack/skills
 ```
 
 ## Available skills
+
+- **`review-loop`**: Evaluate PR review feedback, fix valid findings, reply and resolve, and coordinate agent re-reviews with adaptive waiting and explicit stopping conditions.
 
 - **`ui-prototype`**: Turn UI/UX ideas into polished interactive prototypes
   delivered as one verified, self-contained HTML file.
